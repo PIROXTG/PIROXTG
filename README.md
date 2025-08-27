@@ -24,5 +24,3 @@ I specialize in bot development and enjoy building solutions that make life easi
 ---
 
 💬 Feel free to reach out through my contact bot or follow my channel for the latest updates!
-
-*Replace `PIROXTG` with your actual GitHub username in the stats section above.*
